@@ -12,8 +12,8 @@ email=uy-tanaka@yachiyo-eng.co.jp
 
 about=Provide supporting tool for database operation. Database will store road inspection data and used of road maintenance.
 
-tracker=https://github.com/uyuTanaka/djibouti_roadMainte/issues
-repository=https://github.com/uyuTanaka/djibouti_roadMainte
+tracker=https://github.com/uyuTanaka/RoadNet/issues
+repository=https://github.com/uyuTanaka/RoadNet
 # End of mandatory metadata
 
 # Recommended items:
@@ -25,7 +25,7 @@ hasProcessingProvider=yes
 # Tags are comma separated with spaces allowed
 tags=attribute edit, attribute table, geometry, osm
 
-homepage=https://github.com/uyuTanaka/djibouti_roadMainte/blob/main/README.md
+homepage=https://github.com/uyuTanaka/RoadNet/blob/main/README.md
 category=Analysis
 icon=icon.png
 # experimental flag
