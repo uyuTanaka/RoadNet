@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / plugin output artifacts
+output/*.zip
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDE / OS / Local Agent Rules
+.agents/
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# Local development & packaging environment (not required for plugin runtime)
+build_plugin.py
+plugin_config.json
+make_plugin.bat
+environment.yml
+setup_conda_env.bat
+launch_qgis_dev_env.bat
+qgis_dev_shell.bat
+start_vscode_for_qgis.bat
+pyrightconfig.json
+QGIS_Dev_Environment_Manual.md
+
+# Reference materials, lecture docs & local test/PoC data
+ref_data/
+testData/*
+!testData/.gitkeep
+poc_data/*
+!poc_data/.gitkeep
+!poc_data/README.md
